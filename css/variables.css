@@ -1,0 +1,9 @@
+/* Paleta do Dr. Levi (azul-marinho do Instagram e do RINUR) */
+:root {
+  --brand: #2d5a8a; --brand-strong: #1f4a78; --brand-deep: #1c3a5e; --gold: #c8dcf0; --accent: #7aa6d1; --wine: #13263d; --wine-deep: #0d1b2c;
+  --bg-1: #f8fafc; --bg-2: #eef3f8; --bg-3: #dfe8f2; --bg-4: #1f4a78; --bg-5: #1a4069; --bg-6: #1c3a5e; --bg-7: #132e4a;
+  --text: #1f2733; --text-muted: #4b5666; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d6e2ee; --line: #dde5ee;
+  --font-title: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
